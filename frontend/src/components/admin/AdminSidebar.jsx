@@ -65,7 +65,7 @@ export default function AdminSidebar({ isOpen, onClose }) {
               onClick={handleNavClick}
             >
               <i className={`bi ${item.icon}`} aria-hidden="true"></i>
-              <span>{at.sidebar[item.labelKey]}</span>
+              <span>{at.sidebar?.[item.labelKey] || item.labelKey}</span>
             </NavLink>
           ))}
         </nav>

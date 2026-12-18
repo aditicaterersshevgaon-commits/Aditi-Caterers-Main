@@ -92,7 +92,7 @@ const websiteSettingSchema = new mongoose.Schema(
       address: {
         type: bilingualStringSchema,
         default: () => ({
-          en: 'Warur Bk, Shevgaon - 414502 ,  Maharashtra',
+          en: 'Warur Bk, Shevgaon - 414502, Maharashtra',
           mr: 'वरूर बुद्रुक, शेवगाव - ४१४५०२, महाराष्ट्र',
         }),
       },
@@ -111,7 +111,7 @@ const websiteSettingSchema = new mongoose.Schema(
     // 3. Contact Details
     contact: {
       primaryPhone: { type: String, default: '+91 9975959391' },
-      secondaryPhone: { type: String, default: '+91 9822000000' },
+      secondaryPhone: { type: String, default: '+91 9975869391' },
       whatsappNumber: { type: String, default: '+91 9975959391' },
       email: { type: String, default: 'contact@aditicaterers.in' },
       mapUrl: {

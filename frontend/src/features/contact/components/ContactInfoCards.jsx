@@ -114,7 +114,7 @@ export default function ContactInfoCards() {
             </h3>
             <div className="ac-contact-card-value text-dark">{businessAddress}</div>
             <p className="ac-contact-card-desc">
-              {info.locationNote || 'Serving Ahilyanaga and surrounding districts'}
+              {info.locationNote || 'Serving Ahilyanagar and surrounding districts'}
             </p>
             <div className="mt-auto">
               <span className="badge bg-light text-secondary border px-3 py-2 w-100 text-wrap">

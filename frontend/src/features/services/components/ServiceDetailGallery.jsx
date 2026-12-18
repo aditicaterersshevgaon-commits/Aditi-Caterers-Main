@@ -51,7 +51,7 @@ export default function ServiceDetailGallery({ service }) {
             return (
               <div key={idx} className="col-12 col-sm-6 col-lg-4">
                 <div
-                  className="ac-gallery-card shadow-sm"
+                  className="ac-service-gallery-card shadow-sm"
                   onClick={() => openLightbox(idx)}
                   role="button"
                   tabIndex={0}
@@ -63,7 +63,7 @@ export default function ServiceDetailGallery({ service }) {
                     alt={caption}
                     loading="lazy"
                   />
-                  <div className="ac-gallery-overlay">
+                  <div className="ac-service-gallery-overlay">
                     <h3 className="h6 text-white mb-0 fw-semibold text-truncate">
                       {caption}
                     </h3>

@@ -52,7 +52,7 @@ export default function ServicesGallery({ items = defaultServicesGallery }) {
             return (
               <div key={item.id || idx} className="col-12 col-sm-6 col-lg-4">
                 <div
-                  className="ac-gallery-card shadow-sm"
+                  className="ac-service-gallery-card shadow-sm"
                   onClick={() => openLightbox(idx)}
                   role="button"
                   tabIndex={0}
@@ -64,7 +64,7 @@ export default function ServicesGallery({ items = defaultServicesGallery }) {
                     alt={caption}
                     loading="lazy"
                   />
-                  <div className="ac-gallery-overlay">
+                  <div className="ac-service-gallery-overlay">
                     {category && (
                       <span className="badge bg-gold text-dark align-self-start mb-2 px-2 py-1 small fw-bold">
                         {category}

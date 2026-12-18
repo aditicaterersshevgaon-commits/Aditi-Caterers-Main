@@ -73,8 +73,8 @@ export default function DashboardSummaryCards({ summary = {} }) {
         {cards.map((card) => (
           <div key={card.id} className="col-12 col-sm-6 col-lg-4 col-xl-2">
             <div className="ac-stat-card">
-              <div className="d-flex justify-content-between align-items-start mb-2">
-                <div>
+              <div className="d-flex justify-content-between align-items-start gap-2 mb-2">
+                <div className="min-w-0">
                   <div className="ac-stat-card-title">{card.title}</div>
                   <div className={`ac-stat-card-num ${card.colorClass}`}>{card.count}</div>
                 </div>
@@ -91,7 +91,7 @@ export default function DashboardSummaryCards({ summary = {} }) {
                   <i className={`bi ${card.icon} fs-5`}></i>
                 </div>
               </div>
-              <div className="small text-muted text-truncate" title={card.desc}>
+              <div className="small text-muted" style={{ fontSize: '0.82rem', lineHeight: '1.35' }} title={card.desc}>
                 {card.desc}
               </div>
             </div>

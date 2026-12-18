@@ -80,8 +80,8 @@ export default function DashboardQuickActions() {
           <div key={act.path} className="col-12 col-sm-6 col-md-4">
             <Link
               to={act.path}
-              className="text-decoration-none border rounded-3 p-3 d-flex align-items-center gap-3 bg-white h-100 transition-hover"
-              style={{ transition: 'all 0.2s ease' }}
+              className="text-decoration-none border rounded-3 p-3 d-flex align-items-center gap-3 bg-white h-100 w-100 overflow-hidden transition-hover"
+              style={{ transition: 'all 0.2s ease', minWidth: 0 }}
             >
               <div
                 className="rounded-3 d-flex align-items-center justify-content-center p-2 flex-shrink-0"
@@ -90,9 +90,9 @@ export default function DashboardQuickActions() {
               >
                 <i className={`bi ${act.icon} fs-5`}></i>
               </div>
-              <div className="min-w-0">
-                <div className="fw-semibold text-dark text-truncate">{isMr ? act.labelMr : act.labelEn}</div>
-                <div className="text-muted small text-truncate" style={{ fontSize: '0.78rem' }}>
+              <div className="min-w-0 flex-grow-1">
+                <div className="fw-semibold text-dark">{isMr ? act.labelMr : act.labelEn}</div>
+                <div className="text-muted small" style={{ fontSize: '0.78rem', lineHeight: '1.35' }}>
                   {isMr ? act.descMr : act.descEn}
                 </div>
               </div>

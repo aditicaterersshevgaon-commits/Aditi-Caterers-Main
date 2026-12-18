@@ -236,7 +236,7 @@
 }
 
 /* ── Section: Gallery & Lightbox ───────────────────────────── */
-.ac-gallery-card {
+.ac-service-gallery-card {
   position: relative;
   border-radius: 14px;
   overflow: hidden;
@@ -245,18 +245,18 @@
   background-color: #f5eaec;
 }
 
-.ac-gallery-card img {
+.ac-service-gallery-card img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   transition: transform 0.4s ease;
 }
 
-.ac-gallery-card:hover img {
+.ac-service-gallery-card:hover img {
   transform: scale(1.08);
 }
 
-.ac-gallery-overlay {
+.ac-service-gallery-overlay {
   position: absolute;
   inset: 0;
   background: linear-gradient(to top, rgba(69, 19, 29, 0.85) 0%, rgba(69, 19, 29, 0.2) 60%, transparent 100%);
@@ -268,7 +268,7 @@
   padding: 1.25rem;
 }
 
-.ac-gallery-card:hover .ac-gallery-overlay {
+.ac-service-gallery-card:hover .ac-service-gallery-overlay {
   opacity: 1;
 }
 

@@ -455,7 +455,7 @@
 }
 
 @media (max-width: 575.98px) {
-  .ac-brand-logo { height: 42px; }
+  .ac-brand-logo { height: 42px; max-width: 150px; }
   .ac-navbar-inner { padding: 0 1rem; }
 }
 
